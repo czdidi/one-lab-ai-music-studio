@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets & media outputs
+.env
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mid
+*.zip

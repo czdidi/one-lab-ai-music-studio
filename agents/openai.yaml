@@ -1,0 +1,4 @@
+interface:
+  display_name: "oNe Lab · AI Music Studio 3.0"
+  short_description: "从你的灵感出发，创作歌词、Suno 提示词，按需诊断和改善声音。"
+  default_prompt: "使用 $one-lab-ai-music-studio，保留我指定的创作意图，直接给出一版精准的作品。"
